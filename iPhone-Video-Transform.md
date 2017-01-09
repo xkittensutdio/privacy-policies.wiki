@@ -3,5 +3,5 @@
 1. This application doesn’t:
 
 * Collect & use any personal information
-* Store any persona1l data
+* Store any personal data
 * Share it to third party
